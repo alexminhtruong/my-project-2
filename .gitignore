@@ -1,0 +1,4 @@
+# ignore all .keep files
+*.keep
+# ignore all .hintsrc files
+*.hintsrc
